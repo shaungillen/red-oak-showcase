@@ -117,7 +117,6 @@
     }
 
     .preview {
-      aspect-ratio: 16 / 10;
       background: #0a0a09;
       border-bottom: 1px solid var(--border);
       display: flex;
@@ -128,8 +127,9 @@
 
     .preview video {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
+      max-height: 70vh;
+      object-fit: contain;
       display: block;
     }
 
@@ -212,7 +212,7 @@
           <h2 class="card-title">Red Oak Studio Social Campaign</h2>
           <p class="card-desc">Full-page embedded social media campaign presentation and creative direction.</p>
           <a class="btn" href="https://sites.google.com/view/redoakstudiosocialcampaign/full-page-embed" target="_blank" rel="noopener noreferrer">
-            Open Campaign ↗
+            Full Campaign ↗
           </a>
         </div>
       </article>
@@ -226,7 +226,7 @@
           <h2 class="card-title">Red Oak Studio Multi-Version</h2>
           <p class="card-desc">Multi-variant social media concepts and format explorations.</p>
           <a class="btn" href="https://sites.google.com/view/red-oak-studio-multi-version/full-page-embed" target="_blank" rel="noopener noreferrer">
-            Open Multi-Version ↗
+            Full Campaign ↗
           </a>
         </div>
       </article>
