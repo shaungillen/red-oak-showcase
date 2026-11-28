@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Oak Studio — Website Directions</title>
+  <style>
+    :root {
+      --bg: #0e0e0d;
+      --surface: #171715;
+      --surface-hover: #1e1e1b;
+      --border: #2a2926;
+      --text: #f3f1ec;
+      --muted: #a39e93;
+      --accent: #d4a373;
+      --accent-soft: rgba(212, 163, 115, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+      width: 100%;
+    }
+
+    header {
+      margin-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 600px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+
+    .preview {
+      aspect-ratio: 16 / 10;
+      background: #121210;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .card-desc {
+      color: var(--muted);
+      font-size: 14px;
+      flex: 1;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: var(--text);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      color: #0e0e0d;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="eyebrow">Red Oak Studio</div>
+        <h1>Website Directions</h1>
+        <p class="subtitle">Three interactive site concepts ready for review in Figma Make.</p>
+      </div>
+      <nav aria-label="Showcase sections">
+        <a class="nav-link active" href="index.html">Websites</a>
+        <a class="nav-link" href="social.html">Social Media</a>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <!-- Site 1 -->
+      <article class="card">
+        <div class="preview">
+          <img src="assets/hero-plaster-slats--A1vwB2R.png" alt="ROS_ALT_LAYOUT_01 Preview" />
+        </div>
+        <div class="card-body">
+          <span class="tag">Direction 01</span>
+          <h2 class="card-title">ROS_ALT_LAYOUT_01</h2>
+          <p class="card-desc">Editorial split-grid layout with featured project spotlight and modular service cards.</p>
+          <a class="btn" href="https://www.figma.com/make/NdCdoZOK0GahaNrOLqORFn/ROS_ALT_LAYOUT_01?fullscreen=1&t=ovi7K879MSJT94NW-1" target="_blank" rel="noopener noreferrer">
+            Open Site 01 ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- Site 2 -->
+      <article class="card">
+        <div class="preview">
+          <img src="assets/studio-arrival-BQ5cipI4.png" alt="ROS_ALT_LAYOUT_02 Preview" />
+        </div>
+        <div class="card-body">
+          <span class="tag">Direction 02</span>
+          <h2 class="card-title">ROS_ALT_LAYOUT_02</h2>
+          <p class="card-desc">Alternate layout variant with persistent navigation rail and asymmetric content blocks.</p>
+          <a class="btn" href="https://www.figma.com/make/cmNsiU6brOEhrL1AS8fGdG/ROS_ALT_LAYOUT_02?fullscreen=1&t=oE8Esd0odzUcowZz-1" target="_blank" rel="noopener noreferrer">
+            Open Site 02 ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- Site 3 -->
+      <article class="card">
+        <div class="preview">
+          <img src="assets/material-study-D363FLHr.png" alt="ROS_ALT_LAYOUT_03 Preview" />
+        </div>
+        <div class="card-body">
+          <span class="tag">Direction 03</span>
+          <h2 class="card-title">ROS_ALT_LAYOUT_03</h2>
+          <p class="card-desc">Full-width hero showcase with three-column capability and portfolio breakdown.</p>
+          <a class="btn" href="https://www.figma.com/make/S4CK4FtzXsZDa1eqFHkZU0/ROS_ALT_LAYOUT_03?fullscreen=1&t=TxAcXm96BgXWhDrY-1" target="_blank" rel="noopener noreferrer">
+            Open Site 03 ↗
+          </a>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

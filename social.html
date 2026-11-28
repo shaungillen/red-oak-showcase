@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Oak Studio — Social Media</title>
+  <style>
+    :root {
+      --bg: #0e0e0d;
+      --surface: #171715;
+      --surface-hover: #1e1e1b;
+      --border: #2a2926;
+      --text: #f3f1ec;
+      --muted: #a39e93;
+      --accent: #d4a373;
+      --accent-soft: rgba(212, 163, 115, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+      width: 100%;
+    }
+
+    header {
+      margin-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 600px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+
+    .preview {
+      aspect-ratio: 16 / 10;
+      background: #0a0a09;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .preview video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .card-desc {
+      color: var(--muted);
+      font-size: 14px;
+      flex: 1;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: var(--text);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      color: #0e0e0d;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="eyebrow">Red Oak Studio</div>
+        <h1>Social Media</h1>
+        <p class="subtitle">Campaign concepts and multi-version social deliverables.</p>
+      </div>
+      <nav aria-label="Showcase sections">
+        <a class="nav-link" href="index.html">Websites</a>
+        <a class="nav-link active" href="social.html">Social Media</a>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="preview">
+          <video src="assets/ros_social_video.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="card-body">
+          <span class="tag">Campaign 01</span>
+          <h2 class="card-title">Red Oak Studio Social Campaign</h2>
+          <p class="card-desc">Full-page embedded social media campaign presentation and creative direction.</p>
+          <a class="btn" href="https://sites.google.com/view/redoakstudiosocialcampaign/full-page-embed" target="_blank" rel="noopener noreferrer">
+            Open Campaign ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="preview">
+          <video src="assets/ros_social_video_02.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+        <div class="card-body">
+          <span class="tag">Campaign 02</span>
+          <h2 class="card-title">Red Oak Studio Multi-Version</h2>
+          <p class="card-desc">Multi-variant social media concepts and format explorations.</p>
+          <a class="btn" href="https://sites.google.com/view/red-oak-studio-multi-version/full-page-embed" target="_blank" rel="noopener noreferrer">
+            Open Multi-Version ↗
+          </a>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
