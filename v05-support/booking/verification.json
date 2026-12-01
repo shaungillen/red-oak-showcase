@@ -1,0 +1,176 @@
+[
+  {
+    "mode": "standalone",
+    "width": 320,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "linear-gradient(rgba(29, 25, 22, 0.48), rgba(29, 25, 22, 0.68)), url(\"http://127.0.0.1:8768/images/booking/deep-tissue.jpg\")"
+    },
+    "details": false,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "standalone",
+    "width": 390,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "linear-gradient(rgba(29, 25, 22, 0.48), rgba(29, 25, 22, 0.68)), url(\"http://127.0.0.1:8768/images/booking/deep-tissue.jpg\")"
+    },
+    "calendar": "November – December 2026",
+    "details": true,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "standalone",
+    "width": 768,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "linear-gradient(rgba(29, 25, 22, 0.48), rgba(29, 25, 22, 0.68)), url(\"http://127.0.0.1:8768/images/booking/deep-tissue.jpg\")"
+    },
+    "details": false,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "standalone",
+    "width": 1440,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "linear-gradient(rgba(29, 25, 22, 0.48), rgba(29, 25, 22, 0.68)), url(\"http://127.0.0.1:8768/images/booking/deep-tissue.jpg\")"
+    },
+    "calendar": "November – December 2026",
+    "details": true,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "embedded",
+    "width": 320,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none"
+    },
+    "details": false,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "embedded",
+    "width": 390,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none"
+    },
+    "calendar": "November – December 2026",
+    "details": true,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "embedded",
+    "width": 768,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none"
+    },
+    "details": false,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "embedded",
+    "width": 1440,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none"
+    },
+    "calendar": "November – December 2026",
+    "details": true,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "modal",
+    "width": 320,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none",
+      "modal": true,
+      "dialogWidth": 320,
+      "dialogRight": 320
+    },
+    "details": false,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "modal",
+    "width": 390,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none",
+      "modal": true,
+      "dialogWidth": 390,
+      "dialogRight": 390
+    },
+    "calendar": "November – December 2026",
+    "details": true,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "modal",
+    "width": 768,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none",
+      "modal": true,
+      "dialogWidth": 720,
+      "dialogRight": 768
+    },
+    "details": false,
+    "blocked": 0,
+    "errs": []
+  },
+  {
+    "mode": "modal",
+    "width": 1440,
+    "initial": {
+      "overflow": false,
+      "panelOverflow": false,
+      "oneRow": true,
+      "background": "none",
+      "modal": true,
+      "dialogWidth": 720,
+      "dialogRight": 1440
+    },
+    "calendar": "November – December 2026",
+    "details": true,
+    "blocked": 0,
+    "errs": []
+  }
+]

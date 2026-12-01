@@ -1,0 +1,338 @@
+[
+  {
+    "width": 1440,
+    "view": "home",
+    "title": "Red Oak Studio | Massage Therapy in River Oaks, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "priceTexts": [
+      "From $90",
+      "From $90",
+      "From $100"
+    ],
+    "heroAction": {
+      "top": 650.6668701171875,
+      "bottom": 700.6668701171875
+    }
+  },
+  {
+    "width": 1440,
+    "view": "home",
+    "modal": {
+      "x": 660,
+      "y": 0,
+      "w": 780,
+      "h": 900,
+      "iframe": "http://127.0.0.1:8768/",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/",
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nAromatherapy Massage\n+\n\nSESSION LENGTH\n\n60 MIN\n$100\n90 MIN\n$140\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nAromatherapy Massage\nNext available practitioner\n60 min\n$100 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "view": "treatments",
+    "title": "Massage Treatments & Pricing | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "priceTexts": [
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $180",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30"
+    ],
+    "heroAction": null
+  },
+  {
+    "width": 1440,
+    "view": "treatments",
+    "modal": {
+      "x": 660,
+      "y": 0,
+      "w": 780,
+      "h": 900,
+      "iframe": "http://127.0.0.1:8768/?treatment=Deep+Tissue",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/?view=treatments",
+      "dateStep": true,
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nDeep Tissue\n+\n\nSESSION LENGTH\n\n60 MIN\n$90\n90 MIN\n$130\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nDeep Tissue\nNext available practitioner\n60 min\n$90 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "view": "studio",
+    "title": "Our Studio & Your First Visit | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "priceTexts": [],
+    "heroAction": null
+  },
+  {
+    "width": 390,
+    "view": "home",
+    "title": "Red Oak Studio | Massage Therapy in River Oaks, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "priceTexts": [
+      "From $90",
+      "From $90",
+      "From $100"
+    ],
+    "heroAction": {
+      "top": 596.5,
+      "bottom": 646.5
+    }
+  },
+  {
+    "width": 390,
+    "view": "home",
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "iframe": "http://127.0.0.1:8768/",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/",
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nAromatherapy Massage\n+\n\nSESSION LENGTH\n\n60 MIN\n$100\n90 MIN\n$140\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nAromatherapy Massage\nNext available practitioner\n60 min\n$100 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "view": "treatments",
+    "title": "Massage Treatments & Pricing | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "priceTexts": [
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $180",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30"
+    ],
+    "heroAction": null
+  },
+  {
+    "width": 390,
+    "view": "treatments",
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "iframe": "http://127.0.0.1:8768/?treatment=Deep+Tissue",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/?view=treatments",
+      "dateStep": true,
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nDeep Tissue\n+\n\nSESSION LENGTH\n\n60 MIN\n$90\n90 MIN\n$130\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nDeep Tissue\nNext available practitioner\n60 min\n$90 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "view": "studio",
+    "title": "Our Studio & Your First Visit | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "priceTexts": [],
+    "heroAction": null
+  },
+  {
+    "width": 320,
+    "view": "home",
+    "title": "Red Oak Studio | Massage Therapy in River Oaks, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 320,
+    "innerWidth": 320,
+    "priceTexts": [
+      "From $90",
+      "From $90",
+      "From $100"
+    ],
+    "heroAction": {
+      "top": 511.5,
+      "bottom": 561.5
+    }
+  },
+  {
+    "width": 320,
+    "view": "home",
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 640,
+      "iframe": "http://127.0.0.1:8768/",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/",
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nAromatherapy Massage\n+\n\nSESSION LENGTH\n\n60 MIN\n$100\n90 MIN\n$140\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nAromatherapy Massage\nNext available practitioner\n60 min\n$100 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "view": "treatments",
+    "title": "Massage Treatments & Pricing | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 320,
+    "innerWidth": 320,
+    "priceTexts": [
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $180",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30"
+    ],
+    "heroAction": null
+  },
+  {
+    "width": 320,
+    "view": "treatments",
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 640,
+      "iframe": "http://127.0.0.1:8768/?treatment=Deep+Tissue",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/?view=treatments",
+      "dateStep": true,
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nDeep Tissue\n+\n\nSESSION LENGTH\n\n60 MIN\n$90\n90 MIN\n$130\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nDeep Tissue\nNext available practitioner\n60 min\n$90 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 320,
+    "view": "studio",
+    "title": "Our Studio & Your First Visit | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 320,
+    "innerWidth": 320,
+    "priceTexts": [],
+    "heroAction": null
+  },
+  {
+    "width": 768,
+    "view": "home",
+    "title": "Red Oak Studio | Massage Therapy in River Oaks, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "priceTexts": [
+      "From $90",
+      "From $90",
+      "From $100"
+    ],
+    "heroAction": {
+      "top": 596.5,
+      "bottom": 646.5
+    }
+  },
+  {
+    "width": 768,
+    "view": "home",
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "w": 768,
+      "h": 900,
+      "iframe": "http://127.0.0.1:8768/",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/",
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nAromatherapy Massage\n+\n\nSESSION LENGTH\n\n60 MIN\n$100\n90 MIN\n$140\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nAromatherapy Massage\nNext available practitioner\n60 min\n$100 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "view": "treatments",
+    "title": "Massage Treatments & Pricing | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "priceTexts": [
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $100",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $90",
+      "From $180",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30",
+      "+15 min · +$30"
+    ],
+    "heroAction": null
+  },
+  {
+    "width": 768,
+    "view": "treatments",
+    "modal": {
+      "x": 0,
+      "y": 0,
+      "w": 768,
+      "h": 900,
+      "iframe": "http://127.0.0.1:8768/?treatment=Deep+Tissue",
+      "active": "Close booking",
+      "url": "http://127.0.0.1:8767/?view=treatments",
+      "dateStep": true,
+      "closed": true
+    },
+    "bookingText": "01 / 03\n01 YOUR TREATMENT\n02 DATE & TIME\n03 YOUR DETAILS\n\nCHOOSE YOUR TREATMENT\n\nDeep Tissue\n+\n\nSESSION LENGTH\n\n60 MIN\n$90\n90 MIN\n$130\n120 MIN\n$180\nPractitioner preference\n\nOptional · leave unselected for the next available practitioner\n\nRei\nSawanee Dhillon\nOptional enhancements\nWarm Stone\n+15 min · +$30\n+\nHead Massage\n+15 min · +$30\n+\nFoot Massage\n+15 min · +$30\n+\nTMJ Massage\n+15 min · +$30\n+\nDeep Tissue\nNext available practitioner\n60 min\n$90 · pay after treatment\nCONTINUE TO DATES & TIMES\n→\nOWNER ACCESS",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "view": "studio",
+    "title": "Our Studio & Your First Visit | Red Oak Studio, Houston",
+    "meta": "noindex, nofollow",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "priceTexts": [],
+    "heroAction": null
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "status": "private candidate implemented; original preserved; review pending",
+  "date": "2026-11-30T22:50:07.898099+00:00",
+  "original_url": "http://127.0.0.1:8770/",
+  "candidate_url": "http://127.0.0.1:8774/",
+  "original_files_hash_matched": 159,
+  "original_index_sha256": "f2e98b7bbd44db298b139f95775fae0012505f323e018b232686b88d9c1d2f97",
+  "original_styles_sha256": "19505e51cb4692340256e25c1db47c00614d4d38b58f59585c6ec1f2f0aeed19",
+  "candidate_index_sha256": "8a1fa1617a3ecc46bee4781d5b604da1a35ea7c7174eb407da4e23e568e38424",
+  "candidate_styles_sha256": "fb0e235edafeced7f46cf4a3a274f2114ba213e3e679113a6cc999a36c926773",
+  "browser_audit": "evidence/browser-audit.json",
+  "browser_scope": "Final revision browser-tested at 1440/390/320 with all details open and closed; 13 chapter opening captures each at 1440 and 390; visual overview inspected before minor caption/support-link update, then rerendered.",
+  "assets_and_anchors": "PASS",
+  "actual_room_originals": 10,
+  "resolved_html_reference_images": 9,
+  "limitations": [
+    "No independent end-to-end visual audit; not all scroll positions inspected",
+    "Environmental production is concept + photos + survey, no verified installed lighting or final new fabrication drawings",
+    "Wordmark source uses live text; outline and display font finalization pending",
+    "No client approval or launch/fabrication/notifications/reservations authorized",
+    "Local loopback only; source ZIP opens offline; private support docs for internal review"
+  ],
+  "browser_results": "PASS: 3 viewport widths, 77 images, zero missing/clipped/overflow, no page errors in test"
+}

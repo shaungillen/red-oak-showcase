@@ -1,0 +1,191 @@
+{
+  "status": "PERFORMED_TESTED_LOCAL_REVIEW",
+  "candidate": "direct_review_v01",
+  "date": "2026-11-30",
+  "url": "http://127.0.0.1:8770/",
+  "preservation": "Round 03 and existing Cook harness unchanged; new independent review candidate.",
+  "sections": 11,
+  "desktop_tiles": 18,
+  "mobile_tiles": 22,
+  "viewport_320": {
+    "w": 320,
+    "scrollW": 320,
+    "clippedCount": 0,
+    "brokenImgs": [],
+    "emptySvgs": 0
+  },
+  "audits": {
+    "1440": {
+      "targetWidth": 1440,
+      "w": 1440,
+      "scrollW": 1440,
+      "overflow": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "bodyOverflowX": "visible",
+      "htmlOverflowX": "visible",
+      "imgCount": 40,
+      "brokenImgs": [],
+      "onerrorCount": 0,
+      "svgCount": 3,
+      "emptySvgs": 0,
+      "sectionCount": 11,
+      "mainDirectSections": 11,
+      "sections": [
+        {
+          "id": "opening",
+          "y": 59,
+          "h": 713
+        },
+        {
+          "id": "strategy",
+          "y": 772,
+          "h": 1295
+        },
+        {
+          "id": "position",
+          "y": 2066,
+          "h": 630
+        },
+        {
+          "id": "identity",
+          "y": 2695,
+          "h": 1626
+        },
+        {
+          "id": "material",
+          "y": 4321,
+          "h": 1360
+        },
+        {
+          "id": "print",
+          "y": 5680,
+          "h": 2854
+        },
+        {
+          "id": "environment",
+          "y": 8534,
+          "h": 2370
+        },
+        {
+          "id": "digital",
+          "y": 10903,
+          "h": 4182
+        },
+        {
+          "id": "guest",
+          "y": 15084,
+          "h": 1574
+        },
+        {
+          "id": "campaign",
+          "y": 16658,
+          "h": 1007
+        },
+        {
+          "id": "launch",
+          "y": 17665,
+          "h": 1070
+        },
+        {
+          "id": "footer",
+          "y": 18734,
+          "h": 367
+        }
+      ]
+    },
+    "390": {
+      "targetWidth": 390,
+      "w": 390,
+      "scrollW": 390,
+      "overflow": false,
+      "clippedCount": 0,
+      "clippedSample": [],
+      "bodyOverflowX": "visible",
+      "htmlOverflowX": "visible",
+      "imgCount": 40,
+      "brokenImgs": [],
+      "onerrorCount": 0,
+      "svgCount": 3,
+      "emptySvgs": 0,
+      "sectionCount": 11,
+      "mainDirectSections": 11,
+      "sections": [
+        {
+          "id": "opening",
+          "y": 103,
+          "h": 771
+        },
+        {
+          "id": "strategy",
+          "y": 873,
+          "h": 1943
+        },
+        {
+          "id": "position",
+          "y": 2816,
+          "h": 709
+        },
+        {
+          "id": "identity",
+          "y": 3525,
+          "h": 1898
+        },
+        {
+          "id": "material",
+          "y": 5422,
+          "h": 1262
+        },
+        {
+          "id": "print",
+          "y": 6684,
+          "h": 2831
+        },
+        {
+          "id": "environment",
+          "y": 9514,
+          "h": 2736
+        },
+        {
+          "id": "digital",
+          "y": 12250,
+          "h": 4931
+        },
+        {
+          "id": "guest",
+          "y": 17180,
+          "h": 2784
+        },
+        {
+          "id": "campaign",
+          "y": 19964,
+          "h": 1752
+        },
+        {
+          "id": "launch",
+          "y": 21715,
+          "h": 1903
+        },
+        {
+          "id": "footer",
+          "y": 23618,
+          "h": 298
+        }
+      ]
+    }
+  },
+  "verification": "Actual CDP captures and visual review by ChatGPT; 320px viewport test, full desktop/mobile tiles; local image and anchor targets exist.",
+  "limitations": [
+    "No persistent remote hosting or public deployment.",
+    "Current typography preview may use system fallback fonts.",
+    "Identity is preferred study, not approved production vector.",
+    "Website screenshots are private language review; not live deployment.",
+    "Print, signage, arrival guide and emails are concepts, not fabricated or implemented.",
+    "Full competitor matrix remains in source research report."
+  ],
+  "hashes": {
+    "index.html": "f2e98b7bbd44db298b139f95775fae0012505f323e018b232686b88d9c1d2f97",
+    "styles.css": "19505e51cb4692340256e25c1db47c00614d4d38b58f59585c6ec1f2f0aeed19",
+    "source_manifest.json": "482ddf95914e989348a7ee9c0759c64df3869778c92f2d45073d430b907e7749"
+  }
+}

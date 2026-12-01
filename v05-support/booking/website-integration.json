@@ -1,0 +1,32 @@
+[
+  {
+    "width": 390,
+    "host": {
+      "open": true,
+      "width": 390,
+      "right": 390
+    },
+    "details": {
+      "treatment": "Aromatherapy Massage",
+      "background": "none",
+      "overflow": false,
+      "query": "Aromatherapy Massage"
+    },
+    "blocked": 0
+  },
+  {
+    "width": 1440,
+    "host": {
+      "open": true,
+      "width": 780,
+      "right": 1440
+    },
+    "details": {
+      "treatment": "Aromatherapy Massage",
+      "background": "none",
+      "overflow": false,
+      "query": "Aromatherapy Massage"
+    },
+    "blocked": 0
+  }
+]

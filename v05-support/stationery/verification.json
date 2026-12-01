@@ -1,0 +1,117 @@
+{
+  "status": "rendered",
+  "layout": {
+    "width": 1440,
+    "scroll": 1440,
+    "images": 26
+  },
+  "mobile": {
+    "width": 390,
+    "scroll": 390
+  },
+  "brokenImages": [],
+  "proofPages": [
+    {
+      "w": 1056,
+      "h": 816,
+      "images": [
+        [
+          336,
+          192
+        ],
+        [
+          336,
+          192
+        ],
+        [
+          336,
+          192
+        ],
+        [
+          336,
+          192
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1056,
+      "h": 816,
+      "images": [
+        [
+          336,
+          192
+        ],
+        [
+          336,
+          192
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          246,
+          246
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1056,
+      "h": 816,
+      "images": [
+        [
+          768,
+          576
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1056,
+      "h": 816,
+      "images": [
+        [
+          768,
+          576
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1056,
+      "h": 816,
+      "images": [
+        [
+          768,
+          576
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1056,
+      "h": 816,
+      "images": [
+        [
+          768,
+          576
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "pdfkit": {
+    "pages": 6,
+    "mediaBox_pt": [
+      792,
+      612
+    ],
+    "all_pages_rasterized": true
+  },
+  "visual_review": "All six proof compositions and eight material scenes reviewed across render iterations; F02 contour separated from headline; fold marks moved outside artwork. Final F02 proof re-inspected. No press proof.",
+  "source_svg_count": 20,
+  "finish_masks": 5,
+  "clean_bases": 5
+}
